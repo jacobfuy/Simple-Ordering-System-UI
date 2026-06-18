@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+width: 100%;
+height: 100%;
+background-color: aqua;
+}
+
+button{
+padding: 10px;
+margin-left: 10px;
+width: 100px;
+height: 50px;
+
+
+}
+main{
+    height: 500px;
+    width: 700px;
+    background-color: black;
+    margin: auto;
+    padding-top: 50px;
+    max-height: 500px;
+    max-width: 700px;
+    overflow-x: auto;
+}
+
+form{
+background-color: red;
+width: 100%;
+height: 100%;
+
+}
+#sales-order{
+height: 200px;
+width: 500px;
+
+
+
+font-size: smaller;
+background-color: darkblue;
+color: white;
+
+}
+form{
+width:100%
+}
+th,td{
+   border: 1px solid black; 
+   
+  
+   
+}
+tbody{
+height: 20px;
+}
+
+input{
+    text-align: center;
+}
+
+
+
+
+
+
+
